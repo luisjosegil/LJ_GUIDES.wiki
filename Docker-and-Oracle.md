@@ -20,4 +20,19 @@ docker images
 Remove image:
 docker rmi image_id
 
+# Access to oracle shell
+sudo docker exec -it oracle bash
+
+sqlpus (user system / passwd oracle ). Passwd must be changed
+
+> Create new user OE
+DROP USER OE CASCADE;
+
+CREATE USER OE QUOTA UNLIMITED ON SYSTEM IDENTIFIED BY OE;
+
+> Grant CONNECT and RESOURCE roles to the OE user.
+
+GRANT CONNECT, RESOURCE TO OE;
+
+
 
