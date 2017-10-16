@@ -22,8 +22,8 @@ docker rm mysql-lj
 
 
 # MYSQL. Add new user for remote access:
-CREATE USER 'ljcd'@'localhost' IDENTIFIED BY '000000';
-CREATE USER 'ljcd'@'%' IDENTIFIED BY '000000';
+CREATE USER 'ljcd'@'localhost' IDENTIFIED BY 'zzzz';
+CREATE USER 'ljcd'@'%' IDENTIFIED BY 'zzzz';
 GRANT ALL ON *.* TO 'ljcd'@'localhost';
 GRANT ALL ON *.* TO 'ljcd'@'%';
 
@@ -32,4 +32,4 @@ GRANT ALL ON *.* TO 'ljcd'@'%';
 mysql -h 127.0.0.1 --port=xxxx -protocol=TCP -uljcd -p
 
 # Import CSV
-mysqlimport -h 127.0.0.1 --port=33060 -protocol=TCP -uljcd -p data1 $filename
+mysqlimport -h 127.0.0.1 --port=xxxx -protocol=TCP -uljcd -p data1 $filename
