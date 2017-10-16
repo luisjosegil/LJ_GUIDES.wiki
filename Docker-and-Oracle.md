@@ -51,3 +51,4 @@ INSERT INTO OE.WLSLOG VALUES('Apr-8-2014-7:06:21-PM-PDT','Notice','WebLogicServe
 
 INSERT INTO OE.WLSLOG VALUES('Apr-8-2014-7:06:22-PM-PDT','Notice','WebLogicServer','AdminServer','BEA-000360','Server started in RUNNING mode');
 
+[External reference](http://www.toadworld.com/platforms/oracle/w/wiki/11638.using-oracle-database-with-docker-engine)
