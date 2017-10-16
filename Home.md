@@ -6,6 +6,8 @@ sudo cat /var/log/syslog | grep "[UFW BLOCK]" |  awk -F'[ ]' '{print $2,$12;}' a
 
 ## DOCKER
 
+> Installation
+
 Remove older versions:
 sudo apt-get remove docker docker-engine
 
