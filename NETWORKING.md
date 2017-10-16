@@ -13,3 +13,5 @@ Search with UDP ports
 Try with ACK packets
 >nmap -sP -PA22 192.168.0.1/24
 
+Not documented (yet):
+>for i in $(seq 0 200000); do nc -v -n -z -w 1 87.222.41.166 $i 2>&1; done | grep 'succeeded'
