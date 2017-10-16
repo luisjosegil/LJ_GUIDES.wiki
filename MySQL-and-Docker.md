@@ -29,7 +29,7 @@ GRANT ALL ON *.* TO 'ljcd'@'%';
 
 
 # IP Access to mysql
-mysql -h 127.0.0.1 --port=33060 -protocol=TCP -uljcd -p
+mysql -h 127.0.0.1 --port=xxxx -protocol=TCP -uljcd -p
 
 # Import CSV
 mysqlimport -h 127.0.0.1 --port=33060 -protocol=TCP -uljcd -p data1 $filename
