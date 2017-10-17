@@ -20,13 +20,28 @@ docker start mysql-lj
 docker stop mysql-lj
 docker rm mysql-lj
 
+## Default password for shell:
 
-# MYSQL. Add new user for remote access:
+Create file ~/.my.cnf
+
+add:
+	[client]
+	user=mysqluser
+	password=mysqlpass
+
+chmod 0600 ~/.my.cnf
+
+# MYSQL. Commands.
+## Add new user for remote access:
 CREATE USER 'ljcd'@'localhost' IDENTIFIED BY 'zzzz';
 CREATE USER 'ljcd'@'%' IDENTIFIED BY 'zzzz';
 GRANT ALL ON *.* TO 'ljcd'@'localhost';
 GRANT ALL ON *.* TO 'ljcd'@'%';
 
+# Access to files
+GRANT FILE ON *.* TO 'testuser'@'localhost';
+mysqldump -u root -p[root_password] [database_name] > dumpfilename.sql
+mysql -u root -p[root_password] [database_name] < dumpfilename.sql
 
 # IP Access to mysql
 mysql -h 127.0.0.1 --port=xxxx -protocol=TCP -uljcd -p
