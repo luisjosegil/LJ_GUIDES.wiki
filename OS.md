@@ -26,3 +26,8 @@ pdftk is also capable of merging multiple pdf files into one pdf.
 >/usr/bin/rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -p 10022" --progress /home/netik_robot/PROCESSED/ netik_robot@netik.uk.to:~/PROCESSED > /dev/null
 
 >/usr/bin/rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -p 10022" --progress ljcd@netik.uk.to:~/BACKUP/Ubuntu0/ /home/ljcd/BACKUP/Ubuntu0/ > /dev/null
+
+## HASH
+>mkpasswd -m sha-512 PASSWORD [SALT]
+
+>mkpasswd is part of whois package
