@@ -2,7 +2,7 @@
 > su -s /bin/bash -c '/home/pi/_Metrology/metro > /tmp/ramdisk/log.metro 2>&1 &' pi
 
 ## PDF
-sudo apt-get install pdftk
+>sudo apt-get install pdftk
 
 to make a new pdf with just pages 1, 2, 4, and 5 from the old pdf, do this:
 
