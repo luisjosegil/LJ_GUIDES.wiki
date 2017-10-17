@@ -21,3 +21,8 @@ you can specify a burst operation to split each page in the input file into a se
 pdftk is also capable of merging multiple pdf files into one pdf.
 
 >pdftk pg_0001.pdf pg_0002.pdf pg_0004.pdf pg_0005.pdf output mynewfile.pdf
+
+# RSYNC
+>/usr/bin/rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -p 10022" --progress /home/netik_robot/PROCESSED/ netik_robot@netik.uk.to:~/PROCESSED > /dev/null
+
+>/usr/bin/rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -p 10022" --progress ljcd@netik.uk.to:~/BACKUP/Ubuntu0/ /home/ljcd/BACKUP/Ubuntu0/ > /dev/null
