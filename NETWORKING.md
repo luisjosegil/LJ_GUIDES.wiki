@@ -16,12 +16,14 @@ Try with ACK packets
 Not documented (yet):
 >for i in $(seq 0 200000); do nc -v -n -z -w 1 87.222.41.166 $i 2>&1; done | grep 'succeeded'
 
+# nc
+>for i in $(seq 1 201); do for j in 22 80 8080 3386; do nc -v -n -z -w 1 192.168.0.$i $j 2>&1; done; done | grep 'succeeded'
+>for i in $(seq 21 50000); do nc -v -n -z -w 1 87.222.15.127 $i 2>&1; done | grep 'succeeded'
+
 # Open ports in our own machine
-sudo netstat -plnt
+>sudo netstat -plnt
 
 # UFW
-sudo ufw allow 10022/tcp
-
 sudo ufw allow 1000:2000/tcp
 
 sudo ufw allow from 192.168.255.255
