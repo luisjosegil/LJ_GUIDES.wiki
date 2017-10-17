@@ -32,3 +32,22 @@ sudo ufw enable
 
 sudo ufw status
 
+# SSH
+4K RSA Key
+>ssh-keygen -t rsa -b 4096 -C "user__machine_name"
+
+2K RSA Key
+>ssh-keygen -t rsa -C "user__machine_name"
+
+
+REVERSE SSH:
+
+Remote machine generates SSH conn and opens a port in the server side:
+
+To open a remote SSH conn on remote side:
+>ssh -p10022 -R 20152:localhost:22 user@server
+
+and on server side:
+>ssh -p20152 netik_robot@localhost
+
+
