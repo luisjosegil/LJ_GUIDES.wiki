@@ -1,0 +1,1 @@
+/usr/bin/wget --no-check-certificate -O - https://freedns.afraid.org/dynamic/update.php?cTIzeHBXYk5sNmZWOVVjUmlwSzU6MTQyMzMxMjg= >> /tmp/log.freedns 2>&1 &
