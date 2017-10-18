@@ -9,8 +9,8 @@ for H5 [ubuntu desktop H5](http://www.orangepi.org/downloadresources/orangepizer
 sudo fdisk -l image.iso
 
 Important info: 
-- Units: sectors of 1 * 512 = 512 bytes
-- Starting point of partitions
+* Units: sectors of 1 * 512 = 512 bytes
+* Starting point of partitions
 offset=starting_point*sector_size
 
 >mount -v -o offset=4194304 -t vfat whatever.img /mnt/img/one
