@@ -14,6 +14,7 @@ Important info:
 offset=starting_point*sector_size
 
 >mount -v -o offset=4194304 -t vfat whatever.img /mnt/img/one
+
 >mount -v -o offset=62914560 -t ext4 whatever.img /mnt/img/two
 
 
