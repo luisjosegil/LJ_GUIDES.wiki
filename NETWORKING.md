@@ -1,4 +1,9 @@
-# nmap
+## IP Scan (paralell)
+#!/bin/sh
+echo $(seq 254) | xargs -P255 -I% -d" " ping -W 1 -c 1 192.168.0.% | grep -E "[0-1].*?:"
+
+
+## nmap
 Search IPs (with ping)
 >nmap -sP 192.168.0.1/24
 >nmap -sn 192.168.0.1-254/24 | egrep "scan report" | awk '{print $5}'
@@ -16,14 +21,14 @@ Try with ACK packets
 Not documented (yet):
 >for i in $(seq 0 200000); do nc -v -n -z -w 1 87.222.41.166 $i 2>&1; done | grep 'succeeded'
 
-# nc
+## nc
 >for i in $(seq 1 201); do for j in 22 80 8080 3386; do nc -v -n -z -w 1 192.168.0.$i $j 2>&1; done; done | grep 'succeeded'
 >for i in $(seq 21 50000); do nc -v -n -z -w 1 87.222.15.127 $i 2>&1; done | grep 'succeeded'
 
-# Open ports in our own machine
+## Open ports in our own machine
 >sudo netstat -plnt
 
-# UFW
+## UFW
 sudo ufw allow 1000:2000/tcp
 
 sudo ufw allow from 192.168.255.255
@@ -34,7 +39,7 @@ sudo ufw enable
 
 sudo ufw status
 
-# SSH
+## SSH
 4K RSA Key
 >ssh-keygen -t rsa -b 4096 -C "user__machine_name"
 
