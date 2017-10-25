@@ -21,6 +21,10 @@ Try with ACK packets
 Not documented (yet):
 >for i in $(seq 0 200000); do nc -v -n -z -w 1 87.222.41.166 $i 2>&1; done | grep 'succeeded'
 
+Forward ports
+>netcat -L 127.0.0.1:22 -p 8080 -vvv
+>Listen on port 8080 of the server, and when somebody tries to connect, establish a link with 127.0.0.1:22
+
 ## nc
 >for i in $(seq 1 201); do for j in 22 80 8080 3386; do nc -v -n -z -w 1 192.168.0.$i $j 2>&1; done; done | grep 'succeeded'
 >for i in $(seq 21 50000); do nc -v -n -z -w 1 87.222.15.127 $i 2>&1; done | grep 'succeeded'
