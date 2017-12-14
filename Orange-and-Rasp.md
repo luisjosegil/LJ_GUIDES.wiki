@@ -2,7 +2,7 @@
 for H5 [ubuntu desktop H5](http://www.orangepi.org/downloadresources/orangepizeroplus/2017-08-15/orangepizeroplus8d51ba2da2a885ee99ab.html)
 
 ## dd
->gunzip ubuntu.iso.gz | sudo dd of=/dev/sdb
+>gunzip -c ubuntu.iso.gz | sudo dd of=/dev/sdb
 >sudo dd if=/dev/sdb bs=4K | gzip > ./ubuntu.iso.gz
 
 ## Mount iso image
